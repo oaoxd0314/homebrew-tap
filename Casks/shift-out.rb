@@ -1,6 +1,6 @@
 cask "shift-out" do
-  version "0.1.1"
-  sha256 "d11da5c058285f22056534a3683a05ccb8b97fba7c8e5ef830c729ee5b7d3c43"
+  version "0.1.2"
+  sha256 "e20555ff3189c1682bfe619b2bfdb0e01ba8a49c3c37e848c6c3578a322ec880"
 
   url "https://github.com/oaoxd0314/shift-out/releases/download/v#{version}/shift-out-aarch64-apple-darwin.dmg"
   name "Shift Out"
